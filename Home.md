@@ -10,8 +10,8 @@ There are 2 different modals for use.
 The confirmation modal takes 5 required props
 * title: The name of the modal
 * message: The message to be displayed (usually a question)
-* submit: A function that specifies what to do if the "Yes" button is clicked
-* cancel: A function that specifies what to do if the "No" button is clicked
+* submit: A function that specifies what to do if the "Yes" button is clicked. You probably want to call setState to close the modal, then dispatch an action
+* cancel: A function that specifies what to do if the "No" button is clicked. You probably want to call setState to close the modal, then dispatch an action
 * opened: A boolean that holds the current status of the modal (opened or not)
 
 The attendees modal takes 4 required props
