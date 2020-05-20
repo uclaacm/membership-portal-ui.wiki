@@ -1,6 +1,6 @@
 Welcome to the membership-portal-ui wiki!
 
-This repo contains the code used to create the front-end of the ACM membership portal (https://members.uclaacm.com)
+This repo contains the code used to create the front-end of the ACM membership portal (https://members.uclaacm.com). Code is written in JavaScript/CSS using the React library, along with Redux to perform state management. We use Docker to spin up the dev and production environment.
 
 # Development
 
